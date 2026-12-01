@@ -339,7 +339,7 @@ class StagingTests(unittest.TestCase):
         with patch.object(c, "dollars", side_effect=dollars), patch.object(c, "quicktrade", return_value=NEW):
             path, files = self.make()
         self.assertEqual(c.decode(files["CCL.json"], "CCL"), OLD)
-        for name in ["MEP.json", "S30N6.json", "BCAHA.json"]:
+        for name in ["MEP.json", "S29E7.json", "BCAHA.json"]:
             self.assertEqual(c.decode(files[name], name), NEW)
         state = g.validate_history(files)
         report = next(r for r in state['publication']['files'] if r['file'] == 'CCL.json')

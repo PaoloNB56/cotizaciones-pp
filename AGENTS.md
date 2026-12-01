@@ -81,7 +81,7 @@ Default section order:
 - pCloud and Termux are no longer selected. Retain previous local files without using them in the GitHub workflow or installation package.
 - FCI source TXT are generated manually from Balanz. Never scrape or automate requests to Balanz. Convert on the PC with the existing converter and manually upload only quote JSON. No mobile/browser converter is wanted.
 - The optional PC launcher in D:\ScriptsPython\pp_feed automates conversion and upload of changed FCI JSON to entradas-fci, using Git Credential Manager. The user still starts Actions separately; it must never dispatch a workflow.
-- Include S30N6 with all available QuickTrade history and the existing close / 1000 conversion. Preserve source files and historical series; do not refresh unrelated outputs for narrow changes.
+- Retain S30N6 as historical-only after maturity; do not download new quotes for it. Preserve its existing close / 1000 convention. Preserve source files and historical series; do not refresh unrelated outputs for narrow changes.
 - Credentials, portfolio files, transactions and original TXT stay outside the public repository and publication. Use the automatic ephemeral GITHUB_TOKEN; no manual token or developer registration is required by this workflow.
 
 ## Project Purpose and Ownership
@@ -100,12 +100,12 @@ Default section order:
 ## Local Contracts and Work Guidance
 
 - INSTRUMENTOS_QT maps output names to verified QuickTrade numeric IDs and dd/MM/yyyy start dates. Requests use especieVencimiento="24 hs.". AN29/AO28 select AN29D/AO28D but keep their PP output names.
-- S30N6 uses ID 37006 and 01/01/2000 as an all-history lower bound, not an asserted listing date. QuickTrade conversion divides by 1000 and rounds to six decimals; do not extend this factor to FCI or another asset class.
+- Retired S30N6 used ID 37006 and 01/01/2000 as an all-history lower bound, not an asserted listing date. QuickTrade conversion divides by 1000 and rounds to six decimals; do not extend this factor to FCI or another asset class.
 - S29E7 uses verified QuickTrade ID 40178 and 01/01/2000 as an all-history lower bound, with the same close / 1000 convention.
 - T15E7 uses verified QuickTrade ID 30325 and 01/01/2000 as an all-history lower bound, with the same close / 1000 convention.
 - Quote JSON contains date-sorted objects with exactly ISO date and numeric close. Reject empty, malformed, nonfinite, nonpositive, duplicated or future data. Preserve all original local JSON/TXT/XLSX during portable runs.
 - Portable QuickTrade verifies HTTPS, ticker, row validity and known historical date coverage. Dolarazo uses venta, skips weekends and refreshes a seven-day overlap including same-day corrections, while preserving older history. The original local Dolarazo path remains incremental after its last date.
-- X29Y6, T13F6, T15D5, T30J6, TTJ26 and TTM26 are disabled in INSTRUMENTOS_QT because the user retired these matured bonds. Preserve their JSON, committed history and public URLs; keep them in SEEDS without provider requests.
+- S30N6, X29Y6, T13F6, T15D5, T30J6, TTJ26 and TTM26 are disabled in INSTRUMENTOS_QT because the user retired these matured bonds. Preserve their JSON, committed history and public URLs; keep them in SEEDS without provider requests.
 - SEEDS is the explicit publication allowlist of 19 series, including inactive bonds and FCI. FCI paths are flattened only in the published destination. No recursive source-directory publication.
 - github_feed.py reads the complete committed snapshot on the dedicated feed-history branch. Missing history requires explicit initialization; corrupt/incomplete history aborts. Pin reads to one commit and verify the saved manifest hashes. Never silently rebuild from stale checkout seeds.
 - GitHub history schema 3 contains 19 series. Only intact schema-1 (exact former 17 series) or schema-2 (18 series including T15E7) snapshots can migrate: preserve all saved series and FCI upload hashes, add only the missing approved seeds (T15E7/S29E7), and persist schema 3 after public verification. Never initialize or replace history to add an instrument. Rollback accepts the exact prior 17/18-series site only when its manifest matches its files.

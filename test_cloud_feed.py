@@ -74,11 +74,11 @@ class ValidationTests(unittest.TestCase):
         book = Workbook()
         sheet = book.active
         sheet.append(["Símbolo", "Fecha", "Cierre"])
-        sheet.append(["S30N6", "02/09/2026", 123.097])
-        sheet.append(["S30N6", "01/09/2026", 123.1])
+        sheet.append(["S29E7", "02/09/2026", 123.097])
+        sheet.append(["S29E7", "01/09/2026", 123.1])
         buffer = io.BytesIO()
         book.save(buffer)
-        rows = c.parse_quicktrade(buffer.getvalue(), "S30N6", date(2026, 9, 11))
+        rows = c.parse_quicktrade(buffer.getvalue(), "S29E7", date(2026, 9, 11))
         self.assertEqual(rows, [{"date": "2026-09-01", "close": 0.1231}, {"date": "2026-09-02", "close": 0.123097}])
         with self.assertRaisesRegex(c.FeedError, "ticker"):
             c.parse_quicktrade(buffer.getvalue(), "AL35", date(2026, 9, 11))
@@ -86,7 +86,7 @@ class ValidationTests(unittest.TestCase):
     def test_truncated_excel_history_stops_before_merge(self):
         with patch.object(c.legacy, "descargar_contenido_quicktrade", return_value=b"test"), patch.object(c, "parse_quicktrade", return_value=OLD):
             with self.assertRaisesRegex(c.FeedError, "faltan"):
-                c.quicktrade("S30N6", NEW, date(2026, 9, 11))
+                c.quicktrade("S29E7", NEW, date(2026, 9, 11))
 
     def test_dolarazo_malformed_row_is_not_silently_skipped(self):
         payload = {"ok": True, "data": [{"fecha": "2026-09-02", "venta": "error"}]}

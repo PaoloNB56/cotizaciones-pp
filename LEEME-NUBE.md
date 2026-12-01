@@ -56,7 +56,7 @@ BCACCA.json BCAHA.json BCMMA.json
 
 T15E7 usa el histórico completo disponible en QuickTrade (ID 30325), con la misma conversión de cierre / 1000. Su URL es [T15E7.json](https://paolonb56.github.io/cotizaciones-pp/T15E7.json). S29E7 usa QuickTrade ID 40178 y la misma conversión; su URL es [S29E7.json](https://paolonb56.github.io/cotizaciones-pp/S29E7.json). La actualización amplía el histórico validado de 18 a 19 series (también admite el esquema anterior de 17); no usar **Inicializar** para incorporar instrumentos.
 
-Los bonos vencidos **X29Y6, T13F6, T15D5, T30J6, TTJ26 y TTM26** se conservan como históricos: ya no se descargan cotizaciones para ellos. Sus JSON y URL siguen disponibles y cada publicación conserva sus datos guardados.
+Los bonos vencidos **S30N6, X29Y6, T13F6, T15D5, T30J6, TTJ26 y TTM26** se conservan como históricos: ya no se descargan cotizaciones para ellos. Sus JSON y URL siguen disponibles y cada publicación conserva sus datos guardados.
 
 También se publican `publication.json` (generación, fechas, recuentos, hashes y resultado de cada serie; también el motivo cuando se conserva por error) y `_pp_feed_probe.json` (cotización ficticia para comprobar sobrescritura). No importar la prueba como instrumento real en PP. No hay página de conversión ni datos de cartera.
 
