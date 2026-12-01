@@ -1,84 +1,84 @@
 {
   "version": 3,
   "applied_fci": {
-    "BCAHA.json": "da9d75aec334318d0fe3cefc600eb8fbef0a2d750f6cb5db7dda63ecd42023ab",
+    "BCAHA.json": "9c3df2b028c0e3d3fc7820049306e74b08b3dd863b69df40d37a4c57e55338a0",
     "BCACCA.json": "a28f2fbc8b54e721269f75cd291cf045a87e3a3d9f445c5f0a56c2c291559eaf",
     "BCMMA.json": "4cc254c6b808ce3c9d0e294603ded6e02eb773ea62b4e9ddbdde918865375876"
   },
   "publication": {
-    "generation": "d37125713ce44c078358f5466580f2bf",
-    "generated_utc": "2026-11-26T01:09:38.497281+00:00",
+    "generation": "5406373d1d8b44b280a9cfaa42ffb3a5",
+    "generated_utc": "2026-12-01T19:25:47.094982+00:00",
     "files": [
       {
         "file": "AL35.json",
-        "count": 483,
+        "count": 487,
         "first": "2024-12-02",
-        "last": "2026-11-25",
+        "last": "2026-12-01",
         "source": "descargado",
-        "sha256": "8ba15223a8c2260c55c6d05a58d5caac5a7bda454b81cdbd9d9c7e2106e89132",
+        "sha256": "3025d07269aeb36f6e4a1d7d35517956862582b1d742d05a3160552136e7a5ef",
         "outcome": "refreshed"
       },
       {
         "file": "AE38.json",
-        "count": 483,
+        "count": 487,
         "first": "2024-12-02",
-        "last": "2026-11-25",
+        "last": "2026-12-01",
         "source": "descargado",
-        "sha256": "a3450737f8374d27c5861f08f2549b112bb6446da0c17762d591d6d1823eb06f",
+        "sha256": "4b7e2f64f434ab9904579dbfe2714a688ab7b628a6746aa837846b81a27e0950",
         "outcome": "refreshed"
       },
       {
         "file": "AL41.json",
-        "count": 483,
+        "count": 487,
         "first": "2024-12-02",
-        "last": "2026-11-25",
+        "last": "2026-12-01",
         "source": "descargado",
-        "sha256": "9c8e79f8ac81d8067ed4e1bbe9948878eed77fe1c34ab32438fa5bcfe66dd998",
+        "sha256": "85a4483fb9e3b7693257e816caa47c4c924c26ec17fd49a461d2a0330ea693d3",
         "outcome": "refreshed"
       },
       {
         "file": "AN29.json",
-        "count": 231,
+        "count": 235,
         "first": "2025-12-15",
-        "last": "2026-11-25",
+        "last": "2026-12-01",
         "source": "descargado",
-        "sha256": "347e071e5f2dfdf2fce97db7408bd20596890a56ac7bd61fa5bef05646400161",
+        "sha256": "76b35bbd585bc5709d1a8ae3e93a7d066c943a4c1cd2fbf2cdbbc7da6b7c0008",
         "outcome": "refreshed"
       },
       {
         "file": "AO28.json",
-        "count": 160,
+        "count": 164,
         "first": "2026-04-01",
-        "last": "2026-11-25",
+        "last": "2026-12-01",
         "source": "descargado",
-        "sha256": "9775b23d491f4b174a7a7b90692aecfcc8ecf817e541f513baf57a5da07f4bea",
+        "sha256": "9f77dbf708b00b9d7c8bfe798974976c3ea6b96433fff187f4e2ec76e5dfd3c3",
         "outcome": "refreshed"
       },
       {
         "file": "S30N6.json",
-        "count": 230,
+        "count": 231,
         "first": "2025-12-16",
-        "last": "2026-11-25",
+        "last": "2026-11-26",
         "source": "descargado",
-        "sha256": "1cc9aafca69660cbbba3c48bdaea9c618b8fd6a45835e11452ce5b7d9418030c",
+        "sha256": "25d3216cf0f2d08ccdb5aa44af232977f09e8994713e00143ffb19b3a573e688",
         "outcome": "refreshed"
       },
       {
         "file": "T15E7.json",
-        "count": 441,
+        "count": 445,
         "first": "2025-02-03",
-        "last": "2026-11-25",
+        "last": "2026-12-01",
         "source": "descargado",
-        "sha256": "32feaa868419f53e20d71570e0f41d95c7e1e7b802648b718a2148fc805adc8f",
+        "sha256": "3c8511fddbad460d1163b5f5248fed6dbac0b689bacaf55dd9a4d0205890649f",
         "outcome": "refreshed"
       },
       {
         "file": "S29E7.json",
-        "count": 58,
+        "count": 62,
         "first": "2026-09-01",
-        "last": "2026-11-25",
+        "last": "2026-12-01",
         "source": "descargado",
-        "sha256": "2dbf2627e7085669eaaaaf72a97ca9b505fb539c9c65371239048da64541f8cc",
+        "sha256": "a0391c5efabbeaefd09b0de93359ab5990d369d1ef33fb65b301b1a4feee6aa7",
         "outcome": "refreshed"
       },
       {
@@ -92,21 +92,20 @@
       },
       {
         "file": "CCL.json",
-        "count": 712,
+        "count": 724,
         "first": "2024-01-02",
-        "last": "2026-11-13",
-        "source": "AVISO: actualización fallida; último histórico válido conservado",
-        "sha256": "afff766770168c8a9a47ec536eb39bd0183af553fbf976e0b0e7075beecb8845",
-        "outcome": "retained_after_error",
-        "error": "CCL: hueco entre el histórico previo y los precios nuevos."
+        "last": "2026-12-01",
+        "source": "descargado",
+        "sha256": "09d590d7324bafd589b81cad9a1cc6ab5062b9f2dcebb5ddadd39cce218db381",
+        "outcome": "refreshed"
       },
       {
         "file": "MEP.json",
-        "count": 723,
+        "count": 727,
         "first": "2024-01-02",
-        "last": "2026-11-25",
+        "last": "2026-12-01",
         "source": "descargado",
-        "sha256": "7746a2f6ac117a9a72747d16482554c7678ce312b2c58c0ebae9e4ed4f227f1f",
+        "sha256": "b4e591b179f1f435fa7d24fa2466cbcb157afb1b8c95ea383f670f3a44232b66",
         "outcome": "refreshed"
       },
       {
@@ -165,11 +164,11 @@
       },
       {
         "file": "BCAHA.json",
-        "count": 3371,
+        "count": 3374,
         "first": "2013-01-04",
-        "last": "2026-11-25",
+        "last": "2026-11-30",
         "source": "carga manual incorporada; se preservaron fechas anteriores",
-        "sha256": "da9d75aec334318d0fe3cefc600eb8fbef0a2d750f6cb5db7dda63ecd42023ab",
+        "sha256": "9c3df2b028c0e3d3fc7820049306e74b08b3dd863b69df40d37a4c57e55338a0",
         "outcome": "refreshed"
       },
       {
@@ -185,8 +184,8 @@
   },
   "probe": [
     {
-      "date": "2026-11-25",
-      "close": 528361660
+      "date": "2026-12-01",
+      "close": 183657020
     }
   ]
 }
