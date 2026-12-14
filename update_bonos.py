@@ -38,6 +38,8 @@ INSTRUMENTOS_QT = {
     #"S30N6": {"simbolo": "37006", "fecha_desde": "01/01/2000"},  # Vencido: conservar JSON sin descarga
     "T15E7": {"simbolo": "30325", "fecha_desde": "01/01/2000"},  # Todo el historico disponible
     "S29E7": {"simbolo": "40178", "fecha_desde": "01/01/2000"},  # Todo el historico disponible
+    "T30A7": {"simbolo": "35927", "fecha_desde": "01/01/2000"},  # Todo el historico disponible
+    "S26F7": {"simbolo": "40742", "fecha_desde": "01/01/2000"},  # Todo el historico disponible
 }
 
 # Dólares desde Dolarazo (API JSON)

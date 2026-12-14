@@ -26,8 +26,12 @@ SITE_NAMES = set(core.SEEDS) | {PUBLICATION, core.PROBE}
 LEGACY_NAMES = {f"{s}.json" for s in (
     "AL35", "AE38", "AL41", "AN29", "AO28", "S30N6", "X29Y6", "CCL", "MEP",
     "T13F6", "T15D5", "T30J6", "TTJ26", "TTM26", "BCACCA", "BCAHA", "BCMMA")}
-HISTORY_VERSION = 3
-LEGACY_SCHEMAS = {1: LEGACY_NAMES, 2: LEGACY_NAMES | {"T15E7.json"}}
+HISTORY_VERSION = 4
+LEGACY_SCHEMAS = {
+    1: LEGACY_NAMES,
+    2: LEGACY_NAMES | {"T15E7.json"},
+    3: LEGACY_NAMES | {"T15E7.json", "S29E7.json"},
+}
 
 
 def json_bytes(value):
@@ -252,7 +256,7 @@ def prepare(work, incoming, client=None, initialize=False, only=None):
             added = sorted(set(core.SEEDS) - LEGACY_SCHEMAS[old_state["version"]])
             saved_count = len(previous)
             previous.update({name: seeds[name] for name in added})
-            summary(f"Ampliación del histórico: se incorpora {', '.join(added)}; "
+            summary(f"Ampliación del histórico: se agregan los archivos {', '.join(added)}; "
                     f"las {saved_count} series guardadas se conservan.")
         for name in core.SEEDS:
             core.require_coverage(seeds[name], previous[name], name)

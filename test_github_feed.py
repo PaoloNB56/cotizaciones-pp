@@ -120,7 +120,7 @@ class StagingTests(unittest.TestCase):
             self.assertEqual(current[name], saved[name])
         self.assertEqual(c.decode(current["T15E7.json"], "T15E7"), OLD)
         state = g.validate_history(current)
-        self.assertEqual(state["version"], 3)
+        self.assertEqual(state["version"], 4)
         self.assertEqual(state["applied_fci"], {"BCACCA.json": c.digest(c.encode(OLD))})
         self.assertEqual(json.loads((path / "run.json").read_bytes())["base_head"], "a" * 40)
         self.assertEqual(set(g.read_site(path / "previous-site", allow_legacy=True)),
@@ -150,7 +150,7 @@ class StagingTests(unittest.TestCase):
         dollars.assert_not_called()
         files = {p.name: p.read_bytes() for p in (path / "next-history").iterdir()}
         state = g.validate_history(files)
-        self.assertEqual(state["version"], 3)
+        self.assertEqual(state["version"], 4)
         self.assertEqual(state["applied_fci"], g.parse_json(saved[g.STATE], "state")["applied_fci"])
         for name in g.LEGACY_SCHEMAS[2]:
             self.assertEqual(files[name], saved[name])
@@ -171,10 +171,42 @@ class StagingTests(unittest.TestCase):
             g.validate_history(bad, allow_legacy=True)
 
     def test_schema_three_requires_s29e7_even_with_legacy_enabled(self):
-        _, files = self.make()
+        files = self.legacy_snapshot(version=3)
         del files["S29E7.json"]
         with self.assertRaises(c.FeedError):
             g.validate_history(files, allow_legacy=True)
+
+    def test_schema_three_adds_both_bonds_and_preserves_confirmed_history(self):
+        self.seeds = {n: NEW for n in c.SEEDS}
+        saved = self.legacy_snapshot(version=3)
+        self.seeds = {n: OLD for n in c.SEEDS}
+        class Client:
+            def load(self): return "a" * 40, saved
+        (self.incoming / "BCAHA.json").write_bytes(c.encode(NEW))
+        for symbol, other in (("S26F7", "T30A7"), ("T30A7", "S26F7")):
+            path = self.root / symbol
+            with patch.object(c, "quicktrade", return_value=NEW) as qt, patch.object(c, "dollars") as dollars:
+                g.prepare(path, self.incoming, Client(), only=symbol)
+            qt.assert_called_once_with(symbol, OLD, c.TODAY())
+            dollars.assert_not_called()
+            files = {p.name: p.read_bytes() for p in (path / "next-history").iterdir()}
+            state = g.validate_history(files)
+            self.assertEqual(state["version"], 4)
+            self.assertEqual(state["applied_fci"], json.loads(saved[g.STATE])["applied_fci"])
+            for name in g.LEGACY_SCHEMAS[3]:
+                self.assertEqual(files[name], saved[name])
+            self.assertEqual(files[symbol + ".json"], c.encode(NEW))
+            self.assertEqual(files[other + ".json"], c.encode(OLD))
+            self.assertEqual(g.read_site(path / "previous-site", allow_legacy=True),
+                             g.site_from_history(saved, allow_legacy=True))
+            self.assertEqual(g.read_site(path / "site"), g.site_from_history(files))
+
+    def test_schema_four_cannot_fall_back_to_nineteen_series(self):
+        _, files = self.make()
+        for name in ("T30A7.json", "S26F7.json"):
+            del files[name]
+            with self.assertRaises(c.FeedError):
+                g.validate_history(files, allow_legacy=True)
 
     def test_schema_two_rollback_verifies_all_twenty_urls(self):
         saved = self.legacy_snapshot(version=2)
