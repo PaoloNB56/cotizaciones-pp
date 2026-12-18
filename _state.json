@@ -6,52 +6,52 @@
     "BCMMA.json": "4cc254c6b808ce3c9d0e294603ded6e02eb773ea62b4e9ddbdde918865375876"
   },
   "publication": {
-    "generation": "0c8b6c1b5f84438c992d292603fc66fe",
-    "generated_utc": "2026-12-16T18:22:33.917408+00:00",
+    "generation": "5e0a6fd8b948497cabcf61f6a2efd8ee",
+    "generated_utc": "2026-12-18T23:38:50.849393+00:00",
     "files": [
       {
         "file": "AL35.json",
-        "count": 497,
+        "count": 499,
         "first": "2024-12-02",
-        "last": "2026-12-16",
+        "last": "2026-12-18",
         "source": "descargado",
-        "sha256": "b6418396705f314b2fcca055a69ba64282bf749f084eede68d81a232cd972710",
+        "sha256": "6e10cd12da8cc0d9bc5a6d4727b5f28b6f30f9c0ba7f504b786090adcb25c295",
         "outcome": "refreshed"
       },
       {
         "file": "AE38.json",
-        "count": 497,
+        "count": 499,
         "first": "2024-12-02",
-        "last": "2026-12-16",
+        "last": "2026-12-18",
         "source": "descargado",
-        "sha256": "d6ebf9fc2a8537f195e8981d9f2e59c48cf9ae25391091340fc9dbaa00e870e3",
+        "sha256": "30fe8c347634db13766c5102417f2ef4d985b0cfa01b35b467c8d58edc936ae2",
         "outcome": "refreshed"
       },
       {
         "file": "AL41.json",
-        "count": 497,
+        "count": 499,
         "first": "2024-12-02",
-        "last": "2026-12-16",
+        "last": "2026-12-18",
         "source": "descargado",
-        "sha256": "4c1f3ae00f374e38223a7e9e4ac5543e746ebf550ae93f82ae9145408a121c0f",
+        "sha256": "c294495f4f9d2b74fe853a7a0022c5962963a6e52572c8abcac42c4a2aca11a4",
         "outcome": "refreshed"
       },
       {
         "file": "AN29.json",
-        "count": 245,
+        "count": 247,
         "first": "2025-12-15",
-        "last": "2026-12-16",
+        "last": "2026-12-18",
         "source": "descargado",
-        "sha256": "3c38378aab22cba5560f19bc412801e5bca60499ec788408779c0b0d28f4024b",
+        "sha256": "cb6625460ab152d1b9f320bfd82e218c4b943bb2cca665000f60fbdeae74f1d9",
         "outcome": "refreshed"
       },
       {
         "file": "AO28.json",
-        "count": 174,
+        "count": 176,
         "first": "2026-04-01",
-        "last": "2026-12-16",
+        "last": "2026-12-18",
         "source": "descargado",
-        "sha256": "dc5028953c2673e3e285b066183cb4a6babdcbccb170f3062ac3e3c56e7405f1",
+        "sha256": "59fce2c1a2c562ba69f117df422b2e17730894058661b5478b4b9f52ac38aa8b",
         "outcome": "refreshed"
       },
       {
@@ -65,38 +65,38 @@
       },
       {
         "file": "T15E7.json",
-        "count": 455,
+        "count": 457,
         "first": "2025-02-03",
-        "last": "2026-12-16",
+        "last": "2026-12-18",
         "source": "descargado",
-        "sha256": "9093b41d023b4c1792940a05291f344645db552c6c452abe40baa64bccf39b2a",
+        "sha256": "dd06f3dff0f06996ef0af7c59d0d82c9eccdef6ba7fcbb46ea4a7cf737751bc1",
         "outcome": "refreshed"
       },
       {
         "file": "S29E7.json",
-        "count": 72,
+        "count": 74,
         "first": "2026-09-01",
-        "last": "2026-12-16",
+        "last": "2026-12-18",
         "source": "descargado",
-        "sha256": "8fb18525f533781ff2346187b2982a674d3eeb8b0f8b0497febba2697db3fd42",
+        "sha256": "8ffbc7b06aadebfb93354bdb2a691657b998d1d6901038d0913a855ac9de5006",
         "outcome": "refreshed"
       },
       {
         "file": "T30A7.json",
-        "count": 273,
+        "count": 275,
         "first": "2025-11-03",
-        "last": "2026-12-16",
+        "last": "2026-12-18",
         "source": "descargado",
-        "sha256": "0592eb43af00731cfe44d2b12bc0d8bbd72371f2badb8499a5f28e6e9f9e94aa",
+        "sha256": "fb24d253cd9a354b7347a75f05d9049b685c96eb636f6bfc05bfeb8bef20dd5b",
         "outcome": "refreshed"
       },
       {
         "file": "S26F7.json",
-        "count": 29,
+        "count": 31,
         "first": "2026-11-02",
-        "last": "2026-12-16",
+        "last": "2026-12-18",
         "source": "descargado",
-        "sha256": "4ec48dfda2640903251edfea86dbda17415fab8dbf124e288377976919c6bfe3",
+        "sha256": "0fc27dbbe09099407ed1bdf4d9e81439da413c794682f13e8b4653f7ed1a9d43",
         "outcome": "refreshed"
       },
       {
@@ -204,8 +204,8 @@
   },
   "probe": [
     {
-      "date": "2026-12-16",
-      "close": 975319717
+      "date": "2026-12-18",
+      "close": 822762347
     }
   ]
 }
